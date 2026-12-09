@@ -1,0 +1,43 @@
+{
+    "name": "innomart/inno-id",
+    "description": "Sign in with Inno ID (OpenID Connect) for PHP and Laravel: PKCE, ES256 tokens, back-channel logout, event webhooks and the event feed.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "ext-openssl": "*",
+        "firebase/php-jwt": "^6.10",
+        "guzzlehttp/guzzle": "^7.8",
+        "psr/simple-cache": "^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "illuminate/support": "^11.0 || ^12.0",
+        "illuminate/http": "^11.0 || ^12.0",
+        "illuminate/routing": "^11.0 || ^12.0",
+        "illuminate/events": "^11.0 || ^12.0",
+        "illuminate/console": "^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "InnoId\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "InnoId\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "InnoId\\Laravel\\InnoIdServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "suggest": {
+        "illuminate/support": "for the Laravel integration (^11 or ^12)"
+    }
+}
